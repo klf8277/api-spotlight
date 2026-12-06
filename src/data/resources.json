@@ -27,7 +27,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "free-models",
@@ -51,7 +51,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "free-api-credits",
@@ -77,7 +77,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "litellm",
@@ -107,7 +107,7 @@
       "total": 29,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "langchain",
@@ -138,7 +138,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "llamaindex",
@@ -169,7 +169,7 @@
       "total": 26,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "vllm",
@@ -195,7 +195,7 @@
       "total": 29,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "ollama",
@@ -220,7 +220,7 @@
       "total": 29,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "mcp",
@@ -246,7 +246,7 @@
       "total": 29,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "promptfoo",
@@ -275,7 +275,7 @@
       "total": 29,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "langfuse",
@@ -303,7 +303,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "helicone",
@@ -331,7 +331,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "chroma",
@@ -359,7 +359,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "qdrant",
@@ -386,7 +386,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "weaviate",
@@ -414,7 +414,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "milvus",
@@ -441,7 +441,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "pinecone",
@@ -469,7 +469,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "modal",
@@ -494,7 +494,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "runpod",
@@ -519,7 +519,7 @@
       "total": 26,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "huggingface-spaces",
@@ -544,7 +544,7 @@
       "total": 28,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "kaggle-datasets",
@@ -568,7 +568,7 @@
       "total": 26,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "common-crawl",
@@ -590,7 +590,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "github-actions",
@@ -615,7 +615,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "cloudflare-pages",
@@ -640,7 +640,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "sentry",
@@ -666,7 +666,7 @@
       "total": 26,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "posthog",
@@ -692,7 +692,7 @@
       "total": 25,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "replicate",
@@ -717,7 +717,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "fireworks-ai",
@@ -739,7 +739,7 @@
       "total": 26,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "perplexity-api",
@@ -761,7 +761,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "model-context-protocol-servers",
@@ -787,7 +787,7 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   },
   {
     "slug": "open-webui",
@@ -815,6 +815,6 @@
       "total": 27,
       "verdict": "Strong Candidate"
     },
-    "last_verified": "2026-10-15"
+    "last_verified": "2026-12-06"
   }
 ]

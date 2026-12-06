@@ -15,7 +15,7 @@
         "gpt-6.1-sol",
         "gpt-6-luna"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "developers.openai.com/api/docs/models documentation confirmed (GPT-6 Astra flagship, GPT-6.1 Sol, GPT-6 Luna)"
     },
     {
@@ -30,7 +30,7 @@
         "claude-sonnet-5-5",
         "claude-haiku-5-5"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "docs.anthropic.com/en/docs/about-claude/models documentation confirmed (Claude 5.5 generation: Opus, Sonnet, Haiku)"
     },
     {
@@ -45,7 +45,7 @@
         "gemini-3.8-flash",
         "gemini-3.8-flash-lite"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "ai.google.dev/gemini-api/docs/models documentation confirmed (Gemini 4 Argon is now available, Gemini 3.8 Flash)"
     },
     {
@@ -59,7 +59,7 @@
         "muse-wonder-1.0",
         "muse-spark-1.3"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "dev.meta.ai/models/muse-wonder documentation confirmed (MUSE family cloud API roster: Muse Wonder 1.0 agentic flagship and Muse Spark 1.3 long-context workhorse; note: Glimmer 30B is a local open-weight release, not a cloud API model, and is excluded from this list)"
     },
     {
@@ -74,7 +74,7 @@
         "grok-4.6",
         "grok-4.5"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "docs.x.ai/docs/models documentation confirmed (Grok 4.7 recommended, Grok 4.6, Grok 4.5 listed)"
     },
     {
@@ -89,7 +89,7 @@
         "command-a-03-2025",
         "command-r-plus-08-2024"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "docs.cohere.com/docs/models documentation confirmed (Command A+ 05-2026, Command A 03-2025, Command R+ 08-2024 live versions listed)"
     },
     {
@@ -104,7 +104,7 @@
         "codestral-latest",
         "mistral-small-latest"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "docs.mistral.ai/getting-started/models/ (Mistral Large Latest, Codestral Latest canonical endpoints)"
     },
     {
@@ -119,7 +119,7 @@
         "deepseek-flash",
         "deepseek-v4-flash"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "api-docs.deepseek.com documentation confirmed (deepseek-v4-pro, deepseek-flash, deepseek-v4-flash endpoints)"
     },
     {
@@ -134,7 +134,7 @@
         "kimi-k2.7-code",
         "kimi-k2.6"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "platform.moonshot.cn/docs/pricing (Kimi K3 flagship series confirmed)"
     },
     {
@@ -149,7 +149,7 @@
         "glm-5.3-Flash",
         "glm-4.7"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "open.bigmodel.cn/dev/api (GLM-5.3 generation flagship & flash models)"
     },
     {
@@ -164,7 +164,7 @@
         "qwen3.6-plus",
         "qwen3.5-flash"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "help.aliyun.com/zh/model-studio (Qwen3.8-Max flagship, Qwen3.6-Plus, Qwen3.5-Flash)"
     },
     {
@@ -179,7 +179,7 @@
         "ernie-4.5-turbo-128k",
         "ernie-speed-128k"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "cloud.baidu.com/doc/WENXINWORKSHOP (ERNIE 5.1 generation and ERNIE 4.5 Turbo)"
     },
     {
@@ -194,7 +194,7 @@
         "doubao-seed-2-1-lite",
         "doubao-seed-evolving"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "volcengine.com/docs/82379 (Doubao Seed 2.1 Pro / Lite model lineup)"
     },
     {
@@ -209,7 +209,7 @@
         "hunyuan-pro",
         "hunyuan-turbos-latest"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "cloud.tencent.com/document/product/1729 (Hunyuan T1 latest flagship series)"
     },
     {
@@ -224,7 +224,7 @@
         "MiniMax-M3",
         "MiniMax-Text-01"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "platform.minimaxi.com/document/models (MiniMax M3.1 Flash and M3 enterprise series)"
     },
     {
@@ -239,7 +239,7 @@
         "step-3.7-flash",
         "step-2"
       ],
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-12-06",
       "evidence": "platform.stepfun.com/docs/llm/model (Step-5 Preview flagship & Step-3.7 Flash)"
     }
   ]

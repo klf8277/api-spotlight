@@ -9,7 +9,7 @@
     "expires_at": "长期有效（以官网为准）",
     "tag": "注册赠额",
     "is_hot": true,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-2",
@@ -21,7 +21,7 @@
     "expires_at": "长期有效（以官网为准）",
     "tag": "注册赠额",
     "is_hot": true,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-3",
@@ -33,7 +33,7 @@
     "expires_at": "长期有效（以官网为准）",
     "tag": "初始额度",
     "is_hot": true,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-4",
@@ -45,7 +45,7 @@
     "expires_at": "长期有效",
     "tag": "免费限额",
     "is_hot": true,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-5",
@@ -57,7 +57,7 @@
     "expires_at": "以官方政策为准",
     "tag": "开发测试",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-6",
@@ -69,7 +69,7 @@
     "expires_at": "长期有效（以官网为准）",
     "tag": "试用额度",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-7",
@@ -81,7 +81,7 @@
     "expires_at": "长期有效（以官网为准）",
     "tag": "免费额度",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-8",
@@ -93,7 +93,7 @@
     "expires_at": "以官方活动为准",
     "tag": "注册赠额",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-9",
@@ -105,7 +105,7 @@
     "expires_at": "以官方活动为准",
     "tag": "试用额度",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-10",
@@ -117,7 +117,7 @@
     "expires_at": "以官方活动为准",
     "tag": "试用额度",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-12",
@@ -129,7 +129,7 @@
     "expires_at": "按 Workers 计划政策（以官网为准）",
     "tag": "免费限额",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-13",
@@ -141,7 +141,7 @@
     "expires_at": "固定有效期 Unknown，以账户政策为准",
     "tag": "试用额度",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-14",
@@ -153,7 +153,7 @@
     "expires_at": "以模型许可证与官方条款为准",
     "tag": "免费自托管",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   },
   {
     "id": "perk-15",
@@ -165,6 +165,6 @@
     "expires_at": "以官方活动条款为准",
     "tag": "按量返还",
     "is_hot": false,
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-06"
   }
 ]

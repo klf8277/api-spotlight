@@ -1,123 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-10-13",
-      "platforms": {
-        "provider-openrouter": {
-          "latency_ms": 41,
-          "success_rate": 100.0
-        },
-        "provider-openai": {
-          "latency_ms": 95,
-          "success_rate": 100.0
-        },
-        "provider-anthropic": {
-          "latency_ms": 121,
-          "success_rate": 100.0
-        },
-        "provider-google": {
-          "latency_ms": 44,
-          "success_rate": 100.0
-        },
-        "provider-xai": {
-          "latency_ms": 100,
-          "success_rate": 100.0
-        },
-        "provider-cohere": {
-          "latency_ms": 121,
-          "success_rate": 100.0
-        },
-        "provider-groq": {
-          "latency_ms": 68,
-          "success_rate": 100.0
-        },
-        "provider-mistral": {
-          "latency_ms": 203,
-          "success_rate": 100.0
-        },
-        "provider-deepseek": {
-          "latency_ms": 309,
-          "success_rate": 100.0
-        },
-        "provider-siliconflow": {
-          "latency_ms": 590,
-          "success_rate": 100.0
-        },
-        "provider-moonshot": {
-          "latency_ms": 1081,
-          "success_rate": 100.0
-        },
-        "provider-zhipu": {
-          "latency_ms": 220,
-          "success_rate": 100.0
-        },
-        "provider-bailian": {
-          "latency_ms": 514,
-          "success_rate": 100.0
-        },
-        "provider-qianfan": {
-          "latency_ms": 1181,
-          "success_rate": 100.0
-        },
-        "provider-volcano": {
-          "latency_ms": 506,
-          "success_rate": 100.0
-        },
-        "provider-tencent": {
-          "latency_ms": 1629,
-          "success_rate": 100.0
-        },
-        "provider-minimax": {
-          "latency_ms": 945,
-          "success_rate": 100.0
-        },
-        "provider-stepfun": {
-          "latency_ms": 1187,
-          "success_rate": 100.0
-        },
-        "provider-together": {
-          "latency_ms": 94,
-          "success_rate": 100.0
-        },
-        "provider-fireworks": {
-          "latency_ms": 35,
-          "success_rate": 100.0
-        },
-        "provider-novita": {
-          "latency_ms": 194,
-          "success_rate": 100.0
-        },
-        "provider-perplexity": {
-          "latency_ms": 160,
-          "success_rate": 100.0
-        },
-        "provider-nvidia": {
-          "latency_ms": null,
-          "success_rate": 0.0
-        },
-        "provider-huggingface": {
-          "latency_ms": 96,
-          "success_rate": 100.0
-        },
-        "provider-cerebras": {
-          "latency_ms": 100,
-          "success_rate": 100.0
-        },
-        "provider-deepinfra": {
-          "latency_ms": 327,
-          "success_rate": 100.0
-        },
-        "provider-sambanova": {
-          "latency_ms": 157,
-          "success_rate": 100.0
-        },
-        "provider-agnes": {
-          "latency_ms": 284,
-          "success_rate": 100.0
-        }
-      }
-    },
-    {
       "date": "2026-10-14",
       "platforms": {
         "provider-openrouter": {
@@ -2143,6 +2026,75 @@
     },
     {
       "date": "2026-11-14",
+      "platforms": {
+        "provider-openai": {
+          "latency_ms": 282,
+          "success_rate": 100.0
+        },
+        "provider-anthropic": {
+          "latency_ms": 274,
+          "success_rate": 100.0
+        },
+        "provider-google": {
+          "latency_ms": 57,
+          "success_rate": 100.0
+        },
+        "provider-meta": {
+          "latency_ms": 214,
+          "success_rate": 100.0
+        },
+        "provider-xai": {
+          "latency_ms": 261,
+          "success_rate": 100.0
+        },
+        "provider-cohere": {
+          "latency_ms": 266,
+          "success_rate": 100.0
+        },
+        "provider-mistral": {
+          "latency_ms": 286,
+          "success_rate": 100.0
+        },
+        "provider-deepseek": {
+          "latency_ms": 140,
+          "success_rate": 100.0
+        },
+        "provider-moonshot": {
+          "latency_ms": 62,
+          "success_rate": 100.0
+        },
+        "provider-zhipu": {
+          "latency_ms": 145,
+          "success_rate": 100.0
+        },
+        "provider-bailian": {
+          "latency_ms": 1509,
+          "success_rate": 100.0
+        },
+        "provider-qianfan": {
+          "latency_ms": 464,
+          "success_rate": 100.0
+        },
+        "provider-volcano": {
+          "latency_ms": 1383,
+          "success_rate": 100.0
+        },
+        "provider-tencent": {
+          "latency_ms": 1536,
+          "success_rate": 100.0
+        },
+        "provider-minimax": {
+          "latency_ms": 278,
+          "success_rate": 100.0
+        },
+        "provider-stepfun": {
+          "latency_ms": 3056,
+          "success_rate": 100.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
       "platforms": {
         "provider-openai": {
           "latency_ms": 282,
