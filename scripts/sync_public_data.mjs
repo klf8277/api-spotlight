@@ -75,10 +75,8 @@ const contract = {
       entries: trends.entries.length,
       period_days: TREND_DAYS,
     },
-    "resources.json": {
-      schema_version: SCHEMA_VERSION,
-      count: resources.length,
-    },
+    // resources.json 仅作为公开快照导出（FILES），不进 files 信封——
+    // Contract v1 信封键为硬编码白名单（contract_validation.py），扩键须同步改门禁。
   },
 };
 writeFileSync(resolve(DST, "contract.json"), JSON.stringify(contract, null, 2) + "\n");
