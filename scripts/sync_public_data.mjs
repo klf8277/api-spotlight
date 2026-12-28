@@ -8,14 +8,28 @@ import { resolve } from "node:path";
 
 const SRC = resolve("src/data");
 const DST = resolve("public/data");
-const FILES = ["platforms.json", "perks.json", "authenticity.json", "official_sources.json", "models_diff.json"];
+const FILES = [
+  "platforms.json",
+  "perks.json",
+  "authenticity.json",
+  "official_sources.json",
+  "models_diff.json",
+  "resources.json",
+];
 const SCHEMA_VERSION = "1.0";
 const TREND_DAYS = 30; // 与 scripts/history_update.py 的历史封顶保持一致
 
 mkdirSync(DST, { recursive: true });
+// 注：resources.json 在 2026-12-28 前漏出白名单，导致公开 /data/resources.json 不存在、
+// 资源页核验日期无法被外部接口读取（MUSE 工单 20261228 修复项）。
+const MISSING = FILES.filter((f) => !existsSync(resolve(SRC, f)));
+if (MISSING.length) {
+  console.error("✗ src/data missing files:", MISSING.join(", "));
+  process.exit(1);
+}
 for (const f of FILES) {
   const s = resolve(SRC, f);
-  if (existsSync(s)) cpSync(s, resolve(DST, f));
+  cpSync(s, resolve(DST, f));
 }
 
 const read = (name) => JSON.parse(readFileSync(resolve(SRC, name), "utf8"));
@@ -43,6 +57,7 @@ writeFileSync(resolve(DST, "trends.json"), JSON.stringify(trends, null, 2) + "\n
 const platforms = read("platforms.json");
 const perks = read("perks.json");
 const auth = read("authenticity.json");
+const resources = read("resources.json");
 const contract = {
   schema_version: SCHEMA_VERSION,
   generated_at: now,
@@ -59,6 +74,10 @@ const contract = {
       schema_version: SCHEMA_VERSION,
       entries: trends.entries.length,
       period_days: TREND_DAYS,
+    },
+    "resources.json": {
+      schema_version: SCHEMA_VERSION,
+      count: resources.length,
     },
   },
 };
