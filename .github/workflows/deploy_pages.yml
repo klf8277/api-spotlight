@@ -50,6 +50,9 @@ jobs:
 
       - name: 构建静态站点
         run: npm run build
+        env:
+          # Sentry 浏览器端错误监控 DSN：公开标识，非机密；缺失时前端自动跳过初始化
+          NEXT_PUBLIC_SENTRY_DSN: ${{ secrets.SENTRY_DSN_WWW }}
 
       # 契约闸门：校验 src/data 与 public/data 快照符合 Contract v1
       # （schema_version、affiliate_url 恒 null、禁商业字段、结构/取值域、快照一致性）
